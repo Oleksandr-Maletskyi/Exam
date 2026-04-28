@@ -8,15 +8,14 @@ import java.util.ArrayList;
 import java.util.Collections;
 import java.util.List;
 @Data
-@AllArgsConstructor
 @NoArgsConstructor
 public class Clinic {
     private static List<Doctor> doctors = Collections.synchronizedList(new ArrayList<>());
     private static List<Patient> patients = Collections.synchronizedList(new ArrayList<>());
     private static List<Appointment> appointments = Collections.synchronizedList(new ArrayList<>());
 
-    private int DoctorNextId;
-    private int PatientNextId;
+    private static int DoctorNextId;
+    private static int PatientNextId;
 
     public static int getDoctorNextId() {
         return DoctorNextId++;
