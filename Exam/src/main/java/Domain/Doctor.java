@@ -10,9 +10,10 @@ import org.apache.logging.log4j.Logger;
 @AllArgsConstructor
 @NoArgsConstructor
 public class Doctor {
+    private int id;
     private static final Logger logger = LogManager.getLogger();
     private String name;
-    private Speciality specialty;
+    private Speciality speciality;
     private int phoneNumber;
 
     public void setName(String name) {

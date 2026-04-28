@@ -11,6 +11,7 @@ import org.apache.logging.log4j.Logger;
 @AllArgsConstructor
 @NoArgsConstructor
 public class Patient {
+    private int id;
     private static final Logger logger = LogManager.getLogger();
     private String name;
     private int phoneNumber;

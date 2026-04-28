@@ -13,4 +13,20 @@ public class Appointment {
     private Patient patient;
     private LocalDateTime appointmentTime;
 
+     public void setDoctor(Doctor doctor) {
+        if(doctor != null) {
+            this.doctor = doctor;
+        } else {
+            throw new IllegalArgumentException("Лікар не може бути null");
+        }
+    }
+
+    public void setPatient(Patient patient){
+        if(patient != null) {
+            this.patient = patient;
+        } else {
+            throw new IllegalArgumentException("Пацієнт не може бути null");
+        }
+    }
+
 }
